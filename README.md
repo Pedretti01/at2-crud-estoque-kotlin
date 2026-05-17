@@ -43,8 +43,6 @@ src/main/kotlin
 | PUT    | /products/{id} |
 | DELETE | /products/{id} |
 
----
-
 ### Estoque
 
 | Método | Endpoint    |
@@ -54,8 +52,6 @@ src/main/kotlin
 | POST   | /stock      |
 | PUT    | /stock/{id} |
 | DELETE | /stock/{id} |
-
----
 
 ### Resumo de Estoque
 
@@ -97,9 +93,9 @@ SUPABASE_KEY=sua_chave_publicavel
 git clone URL_DO_REPOSITORIO
 ```
 
-### 2. Abra no Android Studio / IntelliJ
+### 2. Abra no Android Studio ou IntelliJ
 
-### 3. Configure as variáveis ambiente
+### 3. Configure as variáveis de ambiente
 
 ### 4. Execute o projeto
 
@@ -107,7 +103,7 @@ git clone URL_DO_REPOSITORIO
 ./gradlew run
 ```
 
-ou execute pela IDE.
+ou execute diretamente pela IDE.
 
 ---
 
