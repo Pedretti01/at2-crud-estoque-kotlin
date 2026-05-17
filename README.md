@@ -10,12 +10,12 @@ O projeto utiliza Supabase/PostgreSQL para persistência dos dados e implementa 
 
 ## Tecnologias Utilizadas
 
-* Kotlin
-* Ktor
-* Supabase
-* PostgreSQL
-* kotlinx.serialization
-* Gradle Kotlin DSL
+- Kotlin
+- Ktor
+- Supabase
+- PostgreSQL
+- kotlinx.serialization
+- Gradle Kotlin DSL
 
 ---
 
@@ -35,29 +35,29 @@ src/main/kotlin
 
 ### Produtos
 
-| Método | Endpoint       |
-| ------ | -------------- |
-| GET    | /products      |
-| GET    | /products/{id} |
-| POST   | /products      |
-| PUT    | /products/{id} |
+| Método | Endpoint |
+|---|---|
+| GET | /products |
+| GET | /products/{id} |
+| POST | /products |
+| PUT | /products/{id} |
 | DELETE | /products/{id} |
 
 ### Estoque
 
-| Método | Endpoint    |
-| ------ | ----------- |
-| GET    | /stock      |
-| GET    | /stock/{id} |
-| POST   | /stock      |
-| PUT    | /stock/{id} |
+| Método | Endpoint |
+|---|---|
+| GET | /stock |
+| GET | /stock/{id} |
+| POST | /stock |
+| PUT | /stock/{id} |
 | DELETE | /stock/{id} |
 
 ### Resumo de Estoque
 
-| Método | Endpoint       |
-| ------ | -------------- |
-| GET    | /stock/summary |
+| Método | Endpoint |
+|---|---|
+| GET | /stock/summary |
 
 ---
 
@@ -65,12 +65,12 @@ src/main/kotlin
 
 ### Tabelas
 
-* products
-* stock_items
+- products
+- stock_items
 
 ### View
 
-* stock_summary
+- stock_summary
 
 ---
 
